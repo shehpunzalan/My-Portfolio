@@ -5,9 +5,9 @@ const Contact = () => {
     <main>
       <section className="section">
         <h2>Contact Me</h2>
-        <p>Email: your.email@example.com</p>
-        <p>Phone: +1 (123) 456-7890</p>
-        <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile">linkedin.com/in/yourprofile</a></p>
+        <p>Email: sherylpunzalan18@gmail.com</p>
+        <p>Phone: +639 663-171680</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/punzalan-sheryl-l-1847ab392">linkedin.com/in/yourprofile</a></p>
       </section>
     </main>
   );

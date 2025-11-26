@@ -3,16 +3,16 @@ import React from 'react';
 const Projects = () => {
   const projects = [
     {
-      title: 'Project 1: Inventory Reorder App',
+      title: 'Project 1: Team Project',
       description: 'A React app that predicts product reorders based on inventory and sales data.',
       image: 'https://via.placeholder.com/300', // Replace with actual image URL
-      link: 'https://github.com/yourusername/project1',
+      link: 'https://github.com/shehpunzalan/Team-Project.git',
     },
     {
-      title: 'Project 2: E-Commerce Site',
+      title: 'Project 2: Task Flow',
       description: 'A full-stack e-commerce platform built with MERN stack.',
       image: 'https://via.placeholder.com/300',
-      link: 'https://github.com/yourusername/project2',
+      link: 'https://github.com/shehpunzalan/Task-Flow.git',
     },
     // Add more projects
   ];

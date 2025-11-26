@@ -5,8 +5,8 @@ const About = () => {
     <main>
       <section className="section">
         <h2>About Me</h2>
-        <p>Hi, I'm [Your Name], a [brief description, e.g., software engineer with 5 years of experience]. I love building innovative solutions and learning new technologies.</p>
-        <p>Based in [Your Location], I specialize in [your specialties, e.g., React, Node.js, and cloud computing].</p>
+        <p>Hi, I'm Sheryl Punzalan, I'm a Software Developer passionate about crafting high-performance web experiences—combining clean code, intuitive UI, and efficient back-end logic</p><br></br>
+        <p>"I specialize in front-end development, UI/UX design, and building engaging web experiences."</p>
       </section>
     </main>
   );
